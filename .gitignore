@@ -1,3 +1,6 @@
 node_modules
 .env
 .env.local
+engine/index.json
+engine/docs/
+engine/mdn-javascript/
